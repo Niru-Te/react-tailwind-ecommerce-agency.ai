@@ -1,6 +1,7 @@
 import React from 'react'
 import assets from '../assets/assets'
 import {motion} from 'motion/react'
+import { Login } from './Login'
 
 const Footer = ({theme}) => {
   return (
@@ -25,8 +26,7 @@ const Footer = ({theme}) => {
             <ul className='flex gap-8'>
                 <li><a className='hover:text-primary' href="#hero">Home</a></li>
                 <li><a className='hover:text-primary' href="#services">Services</a></li>
-                <li><a className='hover:text-primary' href="#our-work">Our Work</a></li>
-                <li><a className='hover:text-primary' href="#contact-us">Contact Us</a></li>
+                <l><a className='hover:text-primary' href="#our-work">Our Work</a></l>
             </ul>
         </motion.div>
         <motion.div 
